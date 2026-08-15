@@ -16,4 +16,12 @@ npm run build
 
 `app/`은 화면, `lib/`은 사건 콘텐츠·학습 판정·상태 전환, `docs/`는 수업·검토 문서입니다. 브라우저 저장소, 입력칸, 외부 폰트·분석·이미지 요청을 사용하지 않습니다. 새로고침하면 활동은 초기화됩니다.
 
-배포 주소: 아직 없음(로컬 구현)
+## GitHub Pages 배포
+
+정적 학습 화면은 GitHub Pages에서 제공합니다.
+
+배포 주소: https://wbmaker2.github.io/reference-expression-control-room/
+
+```bash
+npm run build:pages
+```

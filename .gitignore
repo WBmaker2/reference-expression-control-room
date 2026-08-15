@@ -39,7 +39,9 @@ yarn-error.log*
 next-env.d.ts
 *.tsbuildinfo
 /dist/
+/dist-pages/
 /.wrangler/
 /outputs/
 /work/
 .gstack/
+/.playwright-cli/
