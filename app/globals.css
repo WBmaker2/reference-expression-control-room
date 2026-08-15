@@ -25,7 +25,18 @@ button:disabled { opacity:.52; cursor:not-allowed; }
 .primary { background:var(--navy); color:#fff; border-color:var(--navy); }
 .primary:hover { background:#0f3559; }
 .secondary { border-color:var(--teal); color:#075d61; }
+.gi-pulse { animation:gi-pulse 2.2s ease-in-out infinite; }
+@keyframes gi-pulse { 0%,100% { box-shadow:0 0 0 0 #1b426866; } 50% { box-shadow:0 0 0 7px #1b42661c,0 0 20px 4px #3fb7aa55; } }
 .actions { display:flex; gap:.7rem; flex-wrap:wrap; margin-top:1.35rem; }
+.step-guide { margin:1rem 0; padding:.7rem .9rem; border:2px solid #98cfca; border-radius:14px; background:#eefaf8; }
+.step-guide-label { display:block; color:#17666b; font-size:.78rem; font-weight:900; letter-spacing:.04em; }
+.step-guide strong { display:block; margin-top:.12rem; color:#123b59; font-size:1.05rem; }
+.step-guide p { margin:.12rem 0 0; font-size:.95rem; }
+.help-steps { display:grid; gap:.55rem; padding-left:1.5rem; }
+.help-steps li { padding:.5rem .6rem; border-radius:10px; background:#eef9f7; }
+.help-steps strong,.help-steps span { display:block; }
+.help-steps span { font-size:.92rem; }
+.help-tip { padding:.65rem .8rem; border-left:4px solid var(--teal); background:#eef9f7; }
 .event-progress-compact { display:none; }
 .event-rail { display:grid; grid-template-columns:repeat(5,minmax(0,1fr)); gap:.3rem; padding:0; margin:1rem 0; list-style:none; }.event-rail li { display:flex; min-width:0; align-items:center; gap:.3rem; color:#4d7077; font-size:.78rem; font-weight:700; }.event-rail span { display:grid; place-items:center; width:1.45rem; height:1.45rem; flex:0 0 auto; border-radius:50%; background:#d9ecea; }.event-rail li[aria-current="step"] { color:#123b59; }.event-rail li[aria-current="step"] span { color:#fff; background:var(--navy); }
 .inline-error { margin:.8rem 0; padding:.7rem .85rem; border-left:5px solid #b7432e; border-radius:8px; background:#fff1ed; color:#812c1c; font-weight:800; }.inline-notice { margin:.8rem 0; padding:.65rem .85rem; border-left:5px solid #d27a20; background:#fff5df; }
