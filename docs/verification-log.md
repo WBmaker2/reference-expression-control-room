@@ -88,3 +88,14 @@
 - 5단계 진행표와 모바일 진행 점은 활동 중 계속 보였습니다.
 
 생략 문제의 최종 클릭 완주와 완료 요약 추가 캡처는 브라우저 안전장치가 동일 클릭 명령을 세 번 연속 차단해 재시도하지 않았습니다. 해당 분기와 이번 활동에서 배운 점은 UI 계약 테스트·정적 코드 검사로 확인했으며, 실제 학생 사용성 완료 증거로 과장하지 않습니다. 실제 iPhone/Android, 200% 확대, forced-colors, VoiceOver는 이번 범위에서 수행하지 않았습니다. VoiceOver는 프로젝트 규칙에 따라 제외했습니다.
+
+
+## 2026-09-02 GitHub Pages 릴리스
+
+- 코드 커밋 80a11383976610c971b9dfc773fbfe53d487f73c를 origin/main에 푸시했습니다.
+- Actions 33572991599의 build와 deploy job이 모두 성공했습니다.
+- 공개 주소 https://wbmaker2.github.io/reference-expression-control-room/에서 HTTP 200, 제목, 해시 JavaScript/CSS/favicon 자산을 확인했습니다.
+- 공개 학습자 흐름 활동 시작하기 → 활동 바로 고르기 → 기초 활동 시작 → 첫 문제를 실제 브라우저에서 확인했습니다.
+- 320×800, 375×812, 1280×900 모두 가로 넘침 없이 viewport와 scrollWidth가 일치했습니다.
+- 공개 브라우저 콘솔은 오류 0, 경고 0이었습니다.
+- Actions의 Node.js 20 지원 중단 표시는 실패가 아닌 유지보수 경고입니다.

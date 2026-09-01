@@ -45,7 +45,7 @@
 
 ## 브라우저 확인 증거
 
-확인 주소는 로컬 개발 서버 http://localhost:3016/입니다. 공개 GitHub Pages는 이번 로컬 수정본을 아직 배포하지 않았으므로 기준선 링크로만 취급합니다.
+확인 주소는 로컬 개발 서버 http://localhost:3016/입니다. 이 감사 문서는 배포 전 작성되었지만, 이후 커밋 80a1138이 GitHub Pages에 배포되어 아래 공개 검증을 완료했습니다.
 
 - 320×800 시작 화면: scrollWidth = 320, 가로 넘침 없음. 활동 시작하기의 실제 클래스는 primary gi-pulse.
 - 320×800 활동 선택 화면: 기초·도전 시작 버튼 모두 primary gi-pulse.
@@ -85,6 +85,18 @@ UI 계약에는 대화상자 초점 이동·Tab 순환·Escape 닫기·body 스�
 - lib/update-history.ts: 2026-09-02 업데이트 내역
 - tests/domain.test.mjs, tests/ui-contract.test.mjs: 변경 계약 고정
 - docs/verification-log.md: 점검 증거와 제한 사항
+
+## GitHub Pages 릴리스 확인
+
+- 코드 릴리스 커밋: 80a11383976610c971b9dfc773fbfe53d487f73c
+- GitHub Actions: Deploy GitHub Pages run 33572991599 성공 (build 31초, deploy 8초)
+- 공개 주소: https://wbmaker2.github.io/reference-expression-control-room/
+- 공개 HTML: HTTP 200, 한글 제목과 Vite 해시 자산 경로 확인
+- 공개 자산: JavaScript, CSS, favicon 모두 HTTP 200
+- 공개 학습자 화면: 시작 → 개념 안내 → 활동 선택 → 기초 활동 → 첫 문제까지 실제 브라우저 확인
+- 공개 반응형: 320×800, 375×812, 1280×900에서 scrollWidth가 viewport와 일치
+- 공개 콘솔: Errors 0, Warnings 0
+- Actions의 Node.js 20 지원 중단 표시는 실패가 아닌 유지보수 경고로 남겼습니다.
 
 ## 오케스트레이터 라우팅 계약
 
