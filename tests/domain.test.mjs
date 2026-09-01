@@ -56,9 +56,9 @@ test("five-step rail maps event screens and validates missing learner choices", 
   assert.equal(flow.progressForStep("interpretation-feedback")?.number, 4);
   assert.equal(flow.progressForStep("before-after-review")?.number, 5);
   assert.equal(flow.progressForStep("route-summary"), null);
-  assert.equal(flow.validationMessageFor({ stage: "candidates", candidates: [], evidences: [], status: null, expectedStatus: "single" }), "가리킬 수 있는 것을 먼저 골라요. 알 수 없으면 마지막 선택지를 골라요.");
-  assert.equal(flow.validationMessageFor({ stage: "evidence", candidates: ["a"], evidences: [], status: null, expectedStatus: "single" }), "그렇게 생각한 까닭을 하나 골라요.");
-  assert.equal(flow.validationMessageFor({ stage: "interpretation", candidates: ["a"], evidences: ["e"], status: null, expectedStatus: "single" }), "몇 가지 뜻으로 읽히는지 먼저 골라요.");
+  assert.equal(flow.validationMessageFor({ stage: "candidates", candidates: [], evidences: [], status: null, expectedStatus: "single" }), "가리키는 것을 하나 이상 골라요. 정말 모르겠으면 마지막 선택지를 골라도 괜찮아요.");
+  assert.equal(flow.validationMessageFor({ stage: "evidence", candidates: ["a"], evidences: [], status: null, expectedStatus: "single" }), "내 생각을 알려 주는 문장을 하나 골라요.");
+  assert.equal(flow.validationMessageFor({ stage: "interpretation", candidates: ["a"], evidences: ["e"], status: null, expectedStatus: "single" }), "뜻이 몇 가지인지 먼저 골라요.");
 });
 
 test("student-visible update history uses easy words", () => {

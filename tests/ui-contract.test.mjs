@@ -71,3 +71,13 @@ test("every step change clears local repair confirmation and warning", () => {
 test("direct speech speaker label has a visible separator", () => {
   assert.match(source, /<small>\{turn\.speaker\}: <\/small>/);
 });
+
+
+test("omission guidance and completion takeaway explain the learning move", () => {
+  assert.match(source, /targetKind === "omission"/);
+  assert.match(source, /빠진 내용을 찾아요/);
+  assert.match(source, /이 문장과 맞는 선택/);
+  assert.match(source, /learning-takeaway/);
+  assert.match(source, /feedbackRecovery/);
+  assert.match(source, /앞뒤 내용을 살펴보면 가리키는 말의 뜻을 더 정확하게 알 수 있어요/);
+});

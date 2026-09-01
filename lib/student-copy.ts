@@ -9,10 +9,10 @@ export const studentStatusLabels: Record<Status, string> = {
 export const studentFeedbackText: Record<FeedbackKind, string> = {
   correct: "앞뒤 내용과 내가 고른 답이 잘 맞아요.",
   "partial-candidates": "가리킬 수 있는 것이 더 있는지 살펴봐요.",
-  "unnecessary-candidate": "앞뒤 내용과 이어지지 않는 것을 빼 봐요.",
-  "missing-evidence": "그렇게 생각한 까닭을 하나 골라요.",
-  "wrong-status": "한 가지, 두 가지 이상, 알 수 없음 중에서 다시 골라 봐요.",
-  "insufficient-information": "맞아요. 앞뒤 내용이 없어서 지금은 누구와 어디인지 알 수 없어요.",
+  "unnecessary-candidate": "앞뒤 내용과 맞지 않는 것은 빼고 다시 살펴봐요.",
+  "missing-evidence": "내가 그렇게 생각한 까닭을 하나 골라요.",
+  "wrong-status": "한 가지인지, 여러 가지인지, 알 수 없는지 다시 골라 봐요.",
+  "insufficient-information": "맞아요. 앞뒤 내용이 없어서 누구와 어디인지 아직 알 수 없어요.",
 };
 
 export const studentCopy = {
@@ -21,9 +21,9 @@ export const studentCopy = {
   candidatesLegend: "가리킬 수 있는 것을 모두 골라요. 여러 개일 수도 있어요.",
   evidenceLegend: "그렇게 생각한 까닭을 골라요.",
   evidenceLabel: "이유가 되는 문장",
-  candidateError: "가리킬 수 있는 것을 먼저 골라요. 알 수 없으면 마지막 선택지를 골라요.",
-  evidenceError: "그렇게 생각한 까닭을 하나 골라요.",
-  interpretationError: "몇 가지 뜻으로 읽히는지 먼저 골라요.",
+  candidateError: "가리키는 것을 하나 이상 골라요. 정말 모르겠으면 마지막 선택지를 골라도 괜찮아요.",
+  evidenceError: "내 생각을 알려 주는 문장을 하나 골라요.",
+  interpretationError: "뜻이 몇 가지인지 먼저 골라요.",
 } as const;
 
 export function labelSituationKey(key: string) {
